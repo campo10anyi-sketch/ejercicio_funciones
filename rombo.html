@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assent/css/style.css">
+</head>
+<body>
+    <header></header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            figuras planas
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="../cubos.html" > cubos</a></li>
+            <li><a class="dropdown-item" href="../esfera.html"> Esfera </a></li>
+            <li><a class="dropdown-item" href="../cono.html">cono </a></li>
+            <li><a class="dropdown-item" href="../cilindro.html">cilindro </a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./Paralelepipedo.html">paralelepipedo</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            figuras solidas
+          </a>
+          <ul class="dropdown-menu">
+<li><a class="dropdown-item" href="triangulo.html" >triangulo </a></li>
+            <li><a class="dropdown-item" href="parelogramo.html">parelogramo</a></li>
+            <li><a class="dropdown-item" href="retangulo.html">Retangulo</a></li>
+            <li><a class="dropdown-item" href="cuadrado.html">cuadrado</a></li>
+            <li><a class="dropdown-item" href="cometa .html">cometa</a></li>
+            <li><a class="dropdown-item" href="trapecio.html">trapecio</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../rombo.html">Rombo </a></li>
+          </ul>
+        </li>
+       
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+    <main class="TITULO1">
+        <section>
+          <section>
+          <h1>figura plana "rombo"</h1>
+          <h2>el area del rombo es: </h2>
+          <img src="assent/img/rombo.png" alt="el area del rombo es :">
+        </section>
+        <section>
+          <label for="numero1">ingrese el numero Diagonal mayor  :</label>
+          <input type="number" id="numero1" name="numero1">
+
+           <label for="numero2">ingrese el numero diagonal menor   :</label>
+          <input type="number" id="numero2" name="numero2">
+          
+
+      
+          <div>
+            <button type="button" onclick="volrom()">Calcular</button>
+          </div>
+
+
+          <p id="Rombo"></p>
+
+        </section>
+    </main>
+    <aside></aside>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="assent/js/rombo.js"></script>
+    
+</body>
+</html>
